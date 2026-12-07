@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hensley Omondi | DevOps &amp; Cloud Engineer, Toronto</title>
   <meta name="description" content="DevOps and cloud engineer in Toronto. CTO and lead engineer of a regulated betting and payments platform. CI/CD, Docker, PostgreSQL, Redis, AWS. Full-stack background and a CPA-track accounting foundation.">
-  <meta name="theme-color" content="#080c16">
+  <meta name="theme-color" content="#e9efe3">
   <link rel="canonical" href="https://my-cv-nine-smoky.vercel.app/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%2322d3ee'%3EHO%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e9efe3'/%3E%3Crect x='12' width='3' height='64' fill='%23b3372f'/%3E%3Ctext x='38' y='43' font-family='serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23172433'%3EHO%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hensley Omondi | DevOps &amp; Cloud Engineer">
@@ -33,22 +35,16 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav" id="top">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Hensley Omondi, home">
-        <span class="brand-mark">HO</span>
-        <span class="brand-name">Hensley Omondi</span>
-      </a>
-      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="nav-links" class="nav-links" aria-label="Primary">
+  <header class="bar" id="top">
+    <div class="bar-inner">
+      <a class="mark" href="#top">Hensley Omondi</a>
+      <nav class="nav" aria-label="Primary">
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#credentials">Credentials</a>
         <a href="#contact">Contact</a>
-        <a class="btn btn-small" href="Hensley_Resume.pdf" download>Resume (PDF)</a>
+        <a class="nav-resume" href="Hensley_Resume.pdf" download>Resume</a>
       </nav>
     </div>
   </header>
@@ -56,56 +52,57 @@
   <main id="main">
 
     <!-- HERO -->
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <p class="status"><span class="dot" aria-hidden="true"></span> Open to DevOps and cloud engineer roles</p>
-        <h1>Hensley Omondi</h1>
-        <p class="role">DevOps &amp; Cloud Engineer <span class="role-sub">with a full-stack and finance background</span></p>
-        <p class="lede">
-          I ship and run production systems that handle real money. As CTO and lead engineer of a regulated betting
-          and payments platform, I set up the CI/CD pipeline, the release process and the reliability checks, and I lead
-          the team that builds on them. I came to DevOps through full-stack engineering, so I can debug from the
-          browser down to the database.
-        </p>
-        <div class="cta">
-          <a class="btn" href="Hensley_Resume.pdf" download>Download resume</a>
-          <a class="btn btn-ghost" href="mailto:Hensleyomondi@gmail.com">Email me</a>
-          <a class="btn btn-ghost" href="https://github.com/swayhensley" rel="noopener">GitHub</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/hensley-omondi/" rel="noopener">LinkedIn</a>
+    <section class="row hero" aria-labelledby="h-hero">
+      <div class="gutter"></div>
+      <div class="body hero-body">
+        <div class="hero-text">
+          <h1 id="h-hero">DevOps engineer for systems that handle real money.</h1>
+          <p class="lede">
+            I run the CI/CD, releases and reliability checks for a regulated betting and payments
+            platform in Kenya, and I lead the four developers who build on it. I started as an accountant,
+            so I build for audit trails and reconciliation from day one.
+          </p>
+          <p class="stamp-line"><span class="stamp">Open to DevOps and cloud roles in Toronto</span></p>
+          <p class="actions">
+            <a class="btn" href="Hensley_Resume.pdf" download>Download resume (PDF)</a>
+            <a href="mailto:Hensleyomondi@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/hensley-omondi/" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/swayhensley" rel="noopener">GitHub</a>
+          </p>
         </div>
-        <ul class="facts" aria-label="Quick facts">
-          <li>Toronto, ON</li>
-          <li>Canadian Permanent Resident</li>
-          <li>4+ years shipping production software</li>
-        </ul>
+        <figure class="portrait">
+          <img src="profile.jpg" width="480" height="480" alt="Hensley Omondi working at a laptop with headphones on" fetchpriority="high">
+        </figure>
       </div>
-      <figure class="portrait">
-        <img src="profile.jpg" width="480" height="480" alt="Portrait of Hensley Omondi working at a laptop" fetchpriority="high">
-      </figure>
     </section>
 
-    <!-- AT A GLANCE -->
-    <section class="wrap glance" aria-label="At a glance">
-      <dl class="metrics">
-        <div><dt>6-job</dt><dd>GitHub Actions pipeline on Unda Bet (lint, typecheck, API and web tests with Postgres and Redis, Playwright, mobile checks)</dd></div>
-        <div><dt>49 / 18</dt><dd>Prisma data models and migrations in the Unda Bet monorepo</dd></div>
-        <div><dt>10+</dt><dd>Client systems delivered end to end at Granular IT</dd></div>
-        <div><dt>4</dt><dd>Developers recruited and directed on the Unda Bet team</dd></div>
-      </dl>
+    <!-- FIGURES -->
+    <section class="row figures" aria-labelledby="h-figures">
+      <div class="gutter"></div>
+      <div class="body">
+        <p class="caption" id="h-figures">Unda Bet, where I am CTO and lead engineer</p>
+        <dl class="ledger">
+          <div><dt>Users served</dt><dd>17,000</dd></div>
+          <div><dt>Bets placed per day</dt><dd>40 to 50</dd></div>
+          <div><dt>Developers I recruited and lead</dt><dd>4</dd></div>
+          <div><dt>Jobs in the CI pipeline</dt><dd>6</dd></div>
+          <div><dt>Database models</dt><dd>49</dd></div>
+          <div class="last"><dt>Database migrations</dt><dd>18</dd></div>
+        </dl>
+      </div>
     </section>
 
     <!-- EXPERIENCE -->
-    <section class="wrap section" id="experience">
-      <h2>Experience</h2>
+    <section class="row start" id="experience" aria-labelledby="h-exp">
+      <div class="gutter"></div>
+      <div class="body"><h2 id="h-exp">Experience</h2></div>
+    </section>
 
-      <article class="job">
-        <header>
-          <div>
-            <h3>Chief Technology Officer</h3>
-            <p class="org">Unda Bet Company Ltd</p>
-          </div>
-          <p class="dates">Nov 2025 to present</p>
-        </header>
+    <article class="row">
+      <div class="gutter"><p class="date">Nov 2025<br>to present</p></div>
+      <div class="body">
+        <h3>Chief Technology Officer</h3>
+        <p class="org">Unda Bet Company Ltd</p>
         <ul>
           <li><strong>Lead engineer and technical decision-maker</strong> for a sportsbook and casino platform in the regulated Kenyan market, serving 17,000 users and 40 to 50 bets per day. I recruited and direct a team of 4 developers, set architecture and priorities, and report technical progress and delivery plans to investors.</li>
           <li><strong>Platform architecture:</strong> directed the build of a TypeScript monorepo (pnpm, Turborepo) with a Next.js 15 player and admin web app, a Fastify 5 API, an Expo mobile app, and PostgreSQL through Prisma, with Redis and BullMQ for background jobs.</li>
@@ -113,185 +110,172 @@
           <li><strong>CI/CD and engineering standards:</strong> established a six-job GitHub Actions pipeline, code-owner review on money and auth paths, and a rule that every financial code path has a real-database integration test.</li>
           <li><strong>Release readiness:</strong> drove KYC, self-exclusion, Kenyan betting tax calculation and manual review gates on large withdrawals. I own the deployment and launch runbooks, with staging on DigitalOcean App Platform and database and Redis health checks.</li>
         </ul>
-        <p class="tags"><span>GitHub Actions</span><span>Turborepo</span><span>PostgreSQL</span><span>Redis</span><span>BullMQ</span><span>DigitalOcean</span><span>M-Pesa Daraja</span></p>
-      </article>
+      </div>
+    </article>
 
-      <article class="job">
-        <header>
-          <div>
-            <h3>Software Engineer II</h3>
-            <p class="org">Granular IT Ltd, Nairobi, Kenya</p>
-          </div>
-          <p class="dates">Jun 2022 to Nov 2025</p>
-        </header>
+    <article class="row">
+      <div class="gutter"><p class="date">Jun 2022<br>to Nov 2025</p></div>
+      <div class="body">
+        <h3>Software Engineer II</h3>
+        <p class="org">Granular IT Ltd, Nairobi, Kenya</p>
         <ul>
           <li>Delivered more than 10 client systems end to end, from build through deployment on Vercel, Render and other cloud platforms, across logistics, retail, property, healthcare and travel.</li>
           <li>Built and operated services with Next.js, React, Django, FastAPI, PostgreSQL, MongoDB Atlas and Supabase, including M-Pesa payment integrations and real-time features over WebSockets.</li>
-          <li>Key projects are described in the Projects section below.</li>
+          <li>The main projects are listed under Projects.</li>
         </ul>
-      </article>
+      </div>
+    </article>
 
-      <article class="job">
-        <header>
-          <div>
-            <h3>Accountant, Sales &amp; Inventory</h3>
-            <p class="org">Nairobi Garments Ltd, Nairobi, Kenya</p>
-          </div>
-          <p class="dates">Sept 2021 to Jun 2022</p>
-        </header>
+    <article class="row">
+      <div class="gutter"><p class="date">Sept 2021<br>to Jun 2022</p></div>
+      <div class="body">
+        <h3>Accountant, Sales and Inventory</h3>
+        <p class="org">Nairobi Garments Ltd, Nairobi, Kenya</p>
         <ul>
           <li><strong>General ledger and reconciliations:</strong> recorded daily transactions and ran regular bank, payables and receivables reconciliations.</li>
           <li><strong>Tax filings and statutory compliance:</strong> prepared and filed monthly VAT, PAYE, NHIF and NSSF returns on schedule.</li>
           <li><strong>Working capital and inventory control:</strong> managed customer invoicing, petty cash controls and stock tracking.</li>
           <li><strong>Audit readiness:</strong> kept structured financial records and was the main contact for external auditors.</li>
         </ul>
-        <p class="note">This is why I design for audit trails, reconciliation and failure handling from the start.</p>
-      </article>
-    </section>
+      </div>
+    </article>
 
     <!-- PROJECTS -->
-    <section class="wrap section" id="projects">
-      <h2>Projects</h2>
-      <p class="section-lede">Production systems I built or led. Live links open the deployed apps.</p>
-
-      <div class="cards">
-        <article class="card">
-          <h3>Unda Bet</h3>
-          <p class="card-role">Lead engineer and CTO</p>
-          <p>Sportsbook and casino platform for the regulated Kenyan market with wallets, M-Pesa payments, bet settlement and admin controls.</p>
-          <ul>
-            <li>pnpm and Turborepo monorepo: Next.js 15, Fastify 5, Expo, Prisma and PostgreSQL</li>
-            <li>Six-job CI pipeline with Postgres and Redis service containers and Playwright end-to-end tests</li>
-            <li>Staging on DigitalOcean App Platform with health checks and launch runbooks</li>
-          </ul>
-          <p class="tags"><span>TypeScript</span><span>Fastify</span><span>Next.js</span><span>Prisma</span><span>BullMQ</span></p>
-          <p class="links"><a href="https://undabet.co.ke" rel="noopener">Live site</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Sherehe SafeRide (GetMeHome)</h3>
-          <p class="card-role">Built solo</p>
-          <p>Nightlife safety app that sends a vetted driver to drive patrons home in their own car, with live trip tracking and an all-night valet option.</p>
-          <ul>
-            <li>Django REST, Django Channels and Daphne for real-time dispatch and WebSocket driver telemetry</li>
-            <li>Immutable four-way payment split (driver, platform, club partner, tax) and M-Pesa pre-authorization</li>
-            <li>Row-level locking on trip updates and an IndexedDB buffer that backfills GPS points after a lost connection</li>
-            <li>Deployed on Render (PostgreSQL, Redis) and Vercel; Jest and Playwright tests</li>
-          </ul>
-          <p class="tags"><span>Next.js</span><span>Django</span><span>Channels</span><span>PostgreSQL</span><span>Render</span></p>
-          <p class="links"><a href="https://sherehe-app-brown.vercel.app/" rel="noopener">Live demo</a></p>
-        </article>
-
-        <article class="card">
-          <h3>MaczenFit</h3>
-          <p class="card-role">Granular IT client project</p>
-          <p>E-commerce store for athletic wear and gym gear with checkout, order fulfillment and an admin dashboard.</p>
-          <ul>
-            <li>React 19 (Vite, Tailwind, Framer Motion), FastAPI and MongoDB Atlas</li>
-            <li>Webhook-confirmed payments across multiple channels, including M-Pesa, card and cash on delivery</li>
-            <li>HttpOnly-cookie JWT login and Cloudinary for image delivery</li>
-          </ul>
-          <p class="tags"><span>React 19</span><span>FastAPI</span><span>MongoDB Atlas</span><span>Vercel</span></p>
-          <p class="links"><a href="https://maczenfit.vercel.app/" rel="noopener">Live site</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Nafuu (M&amp;T Health)</h3>
-          <p class="card-role">Granular IT client project</p>
-          <p>Mobile-first healthcare app for Kenya. Patients find verified hospitals, clinics, doctors and pharmacies, book appointments, get prescriptions and pay online, so they skip the long hospital queues and walk in at their booked time.</p>
-          <ul>
-            <li>React 18, TypeScript and Vite on Supabase: PostgreSQL with about 40 tables and row-level security, Auth, Storage and Deno edge functions</li>
-            <li>11 user roles and admin-approved provider onboarding</li>
-            <li>7 Playwright end-to-end test suites; deployed on Vercel</li>
-          </ul>
-          <p class="tags"><span>React</span><span>Supabase</span><span>RLS</span><span>Playwright</span></p>
-          <p class="links"><a href="https://nafuu.lebbar.online" rel="noopener">Live site</a></p>
-        </article>
+    <section class="row start" id="projects" aria-labelledby="h-proj">
+      <div class="gutter"></div>
+      <div class="body">
+        <h2 id="h-proj">Projects</h2>
+        <p class="intro">Production systems I built or led. Each live link opens the deployed app.</p>
       </div>
-
-      <h3 class="subhead">More work</h3>
-      <ul class="more">
-        <li><strong>Prop Manager:</strong> multi-tenant property management SaaS (Next.js, React Native and Expo, Firestore with organization-scoped security rules). <a href="https://prop-manager-web.vercel.app" rel="noopener">Live</a></li>
-        <li><strong>Beyond Tours:</strong> Kenyan safari booking site on Next.js and Vercel. <a href="https://beyond-tours-peach.vercel.app" rel="noopener">Live</a></li>
-        <li><strong>ScalperBot:</strong> automated gold (XAUUSD) scalping expert advisor for MetaTrader 5, written in MQL5. Places pending stop orders on one-minute charts, sizes trades from a risk percentage, and has a spread filter, 5% daily loss cap, daily trade limit and an equity circuit breaker at 80%. Source code is proprietary; available on request.</li>
-      </ul>
     </section>
 
-    <!-- SKILLS -->
-    <section class="wrap section" id="skills">
-      <h2>Skills</h2>
-      <div class="skills">
-        <div>
-          <h3>CI/CD and release</h3>
-          <p class="chips"><span>GitHub Actions</span><span>Vercel</span><span>Turborepo</span><span>pnpm workspaces</span><span>Staging and production promotion</span><span>Runbooks</span></p>
-        </div>
-        <div>
-          <h3>Cloud and hosting</h3>
-          <p class="chips"><span>DigitalOcean App Platform</span><span>Render</span><span>Vercel</span><span>Firebase</span><span>MongoDB Atlas</span><span>Supabase</span><span>AWS</span></p>
-        </div>
-        <div>
-          <h3>Containers, IaC and Linux</h3>
-          <p class="chips"><span>Docker</span><span>Linux</span><span>Terraform</span><span>Kubernetes</span></p>
-          <p class="skill-note">Docker and Linux are in daily use. Terraform and Kubernetes are in my active learning plan with AWS (see below).</p>
-        </div>
-        <div>
-          <h3>Data and queues</h3>
-          <p class="chips"><span>PostgreSQL</span><span>Redis</span><span>BullMQ</span><span>MongoDB</span><span>Prisma</span></p>
-        </div>
-        <div>
-          <h3>Reliability and security</h3>
-          <p class="chips"><span>Health checks</span><span>JWT and cookie auth</span><span>CORS and environment controls</span><span>Row-level locking</span><span>Row-level security</span><span>Vitest, Jest, Playwright</span></p>
-        </div>
-        <div>
-          <h3>Full-stack</h3>
-          <p class="chips"><span>TypeScript</span><span>Python</span><span>React 19</span><span>Next.js 15</span><span>React Native and Expo</span><span>Fastify</span><span>FastAPI</span><span>Django Channels</span><span>WebSockets</span></p>
-        </div>
+    <article class="row">
+      <div class="gutter"><p class="date">Lead engineer<br>and CTO</p></div>
+      <div class="body">
+        <h3>Unda Bet <a class="ext" href="https://undabet.co.ke" rel="noopener">undabet.co.ke</a></h3>
+        <p>Sportsbook and casino platform for the regulated Kenyan market, with wallets, M-Pesa payments, bet settlement and admin controls.</p>
+        <ul>
+          <li>pnpm and Turborepo monorepo with Next.js 15, Fastify 5, Expo, Prisma and PostgreSQL</li>
+          <li>Six-job CI pipeline with Postgres and Redis service containers and Playwright end-to-end tests</li>
+          <li>Staging on DigitalOcean App Platform with health checks and launch runbooks</li>
+        </ul>
       </div>
+    </article>
 
-      <aside class="building">
-        <h3>Currently building: AWS and Terraform portfolio</h3>
-        <p>I am working through a structured cloud plan, with each project published as a public repo, a README with an architecture diagram, Terraform code and a CI pipeline:</p>
-        <ol>
-          <li>Multi-account AWS landing zone (Organizations, SCPs, IAM Identity Center) in Terraform</li>
+    <article class="row">
+      <div class="gutter"><p class="date">Built solo</p></div>
+      <div class="body">
+        <h3>Sherehe SafeRide, also called GetMeHome <a class="ext" href="https://sherehe-app-brown.vercel.app/" rel="noopener">Live demo</a></h3>
+        <p>Nightlife safety app that sends a vetted driver to drive patrons home in their own car, with live trip tracking and an all-night valet option.</p>
+        <ul>
+          <li>Django REST, Django Channels and Daphne for real-time dispatch and WebSocket driver telemetry</li>
+          <li>Immutable four-way payment split (driver, platform, club partner, tax) and M-Pesa pre-authorization</li>
+          <li>Row-level locking on trip updates, and an IndexedDB buffer that backfills GPS points after a lost connection</li>
+          <li>Deployed on Render (PostgreSQL, Redis) and Vercel, with Jest and Playwright tests</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="gutter"><p class="date">Client project,<br>Granular IT</p></div>
+      <div class="body">
+        <h3>MaczenFit <a class="ext" href="https://maczenfit.vercel.app/" rel="noopener">Live site</a></h3>
+        <p>Online store for athletic wear and gym gear, with checkout, order fulfillment and an admin dashboard.</p>
+        <ul>
+          <li>React 19 (Vite, Tailwind, Framer Motion), FastAPI and MongoDB Atlas</li>
+          <li>Webhook-confirmed payments across multiple channels, including M-Pesa, card and cash on delivery</li>
+          <li>HttpOnly-cookie JWT login and Cloudinary for image delivery</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="gutter"><p class="date">Client project,<br>Granular IT</p></div>
+      <div class="body">
+        <h3>Nafuu, by M&amp;T Health <a class="ext" href="https://nafuu.lebbar.online" rel="noopener">Live site</a></h3>
+        <p>Mobile-first healthcare app for Kenya. Patients find verified hospitals, clinics, doctors and pharmacies, book appointments, get prescriptions and pay online, so they skip the long hospital queues and walk in at their booked time.</p>
+        <ul>
+          <li>React 18, TypeScript and Vite on Supabase: PostgreSQL with about 40 tables and row-level security, Auth, Storage and Deno edge functions</li>
+          <li>11 user roles and admin-approved provider onboarding</li>
+          <li>7 Playwright end-to-end test suites, deployed on Vercel</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="gutter"><p class="date">Other work</p></div>
+      <div class="body">
+        <ul class="plain">
+          <li><strong>Prop Manager</strong> is a multi-tenant property management app built with Next.js, React Native and Expo, and Firestore with organization-scoped security rules. <a href="https://prop-manager-web.vercel.app" rel="noopener">Live site</a></li>
+          <li><strong>Beyond Tours</strong> is a Kenyan safari booking site on Next.js and Vercel. <a href="https://beyond-tours-peach.vercel.app" rel="noopener">Live site</a></li>
+          <li><strong>ScalperBot</strong> is an automated gold (XAUUSD) scalping expert advisor for MetaTrader 5, written in MQL5. It places pending stop orders on one-minute charts and sizes each trade from a risk percentage. Its risk controls are a spread filter, a 5% daily loss cap, a daily trade limit and an equity circuit breaker at 80%. The source code is proprietary and available on request.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- SKILLS -->
+    <section class="row start" id="skills" aria-labelledby="h-skills">
+      <div class="gutter"></div>
+      <div class="body"><h2 id="h-skills">Skills</h2></div>
+    </section>
+
+    <div class="row"><div class="gutter"><p class="date">CI/CD and releases</p></div><div class="body"><p>GitHub Actions, Vercel, Turborepo, pnpm workspaces, staging and production promotion, deployment runbooks</p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Cloud and hosting</p></div><div class="body"><p>DigitalOcean App Platform, Render, Vercel, Firebase, MongoDB Atlas, Supabase, AWS</p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Containers and Linux</p></div><div class="body"><p>Docker and Linux in daily use. Terraform and Kubernetes are in my active learning plan with AWS, described below.</p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Data and queues</p></div><div class="body"><p>PostgreSQL, Redis, BullMQ, MongoDB, Prisma</p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Reliability and security</p></div><div class="body"><p>Health checks, JWT and cookie auth, CORS and environment controls, row-level locking, row-level security, Vitest, Jest, Playwright</p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Full-stack</p></div><div class="body"><p>TypeScript, Python, React 19, Next.js 15, React Native and Expo, Fastify, FastAPI, Django Channels, WebSockets</p></div></div>
+
+    <article class="row">
+      <div class="gutter"><p class="date">In progress</p></div>
+      <div class="body">
+        <h3>AWS and Terraform portfolio</h3>
+        <p>A structured cloud plan. Each project ships as a public repo with an architecture diagram, Terraform code and a CI pipeline. I will link each repo here as it ships.</p>
+        <ol class="plain">
+          <li>Multi-account AWS landing zone with Organizations, SCPs and IAM Identity Center</li>
           <li>Multi-region disaster recovery</li>
           <li>Event-driven serverless application</li>
           <li>EKS with GitOps</li>
           <li>Compliance-as-code and zero-trust controls</li>
           <li>FinOps cost engine</li>
         </ol>
-        <p class="note">Repos will be linked here as each one ships.</p>
-      </aside>
-    </section>
+      </div>
+    </article>
 
     <!-- CREDENTIALS -->
-    <section class="wrap section" id="credentials">
-      <h2>Credentials</h2>
-      <ul class="creds">
-        <li><strong>Cloud Architecture and Administration</strong><span>Seneca Polytechnic, Toronto (in progress)</span></li>
-        <li><strong>Claude Code 101</strong><span>Claude Academy, issued Dec 6, 2026 · <a href="https://academy.claude.com/verify/34c716903f7be779badf4ffda70ed451" rel="noopener">Verify badge</a></span></li>
-        <li><strong>Claude Certified Architect</strong></li>
-        <li><strong>Accounting Technicians Diploma (ATD)</strong><span>KASNEB, KNQF Level 6, passed Dec 2024</span></li>
-        <li><strong>CPA, Sections 1 to 3 passed</strong></li>
-        <li><strong>CS50: Introduction to Computer Science</strong><span>Harvard on edX</span></li>
-      </ul>
+    <section class="row start" id="credentials" aria-labelledby="h-cred">
+      <div class="gutter"></div>
+      <div class="body"><h2 id="h-cred">Credentials</h2></div>
     </section>
 
+    <div class="row"><div class="gutter"><p class="date">In progress</p></div><div class="body"><p><strong>Cloud Architecture and Administration</strong><br>Seneca Polytechnic, Toronto</p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Dec 6, 2026</p></div><div class="body"><p><strong>Claude Code 101</strong><br>Claude Academy. <a href="https://academy.claude.com/verify/34c716903f7be779badf4ffda70ed451" rel="noopener">Verify the badge</a></p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Certified</p></div><div class="body"><p><strong>Claude Certified Architect</strong></p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Dec 2024</p></div><div class="body"><p><strong>Accounting Technicians Diploma (ATD)</strong><br>KASNEB, KNQF Level 6</p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Passed</p></div><div class="body"><p><strong>CPA, Sections 1 to 3</strong></p></div></div>
+    <div class="row"><div class="gutter"><p class="date">Completed</p></div><div class="body"><p><strong>CS50: Introduction to Computer Science</strong><br>Harvard, on edX</p></div></div>
+
     <!-- CONTACT -->
-    <section class="wrap section contact" id="contact">
-      <h2>Let's talk</h2>
-      <p class="section-lede">I am looking for a DevOps, cloud or platform engineering role in the Greater Toronto Area or remote. Email is the fastest way to reach me.</p>
-      <div class="cta">
-        <a class="btn" href="mailto:Hensleyomondi@gmail.com?subject=DevOps%20role">Hensleyomondi@gmail.com</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/hensley-omondi/" rel="noopener">LinkedIn</a>
-        <a class="btn btn-ghost" href="https://github.com/swayhensley" rel="noopener">GitHub</a>
-        <a class="btn btn-ghost" href="Hensley_Resume.pdf" download>Resume (PDF)</a>
+    <section class="row start contact" id="contact" aria-labelledby="h-contact">
+      <div class="gutter"></div>
+      <div class="body">
+        <h2 id="h-contact">Contact</h2>
+        <p class="intro">I am looking for a DevOps, cloud or platform engineering role in the Greater Toronto Area or remote. Email is the fastest way to reach me.</p>
+        <p class="big"><a href="mailto:Hensleyomondi@gmail.com?subject=DevOps%20role">Hensleyomondi@gmail.com</a></p>
+        <p class="actions">
+          <a class="btn" href="Hensley_Resume.pdf" download>Download resume (PDF)</a>
+          <a href="https://www.linkedin.com/in/hensley-omondi/" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/swayhensley" rel="noopener">GitHub</a>
+        </p>
       </div>
     </section>
   </main>
 
-  <footer class="wrap footer">
-    <p>© <span id="year">2026</span> Hensley Omondi · Toronto, ON</p>
-    <p><a href="#top">Back to top</a></p>
+  <footer class="row foot">
+    <div class="gutter"></div>
+    <div class="body">
+      <p>© <span id="year">2026</span> Hensley Omondi, Toronto, Ontario. <a href="#top">Back to top</a></p>
+    </div>
   </footer>
 
   <script src="script.js" defer></script>

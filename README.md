@@ -14,8 +14,9 @@ A single-page static site with no build step and no third-party scripts, so it l
 | File | Purpose |
 | --- | --- |
 | `index.html` | The page: semantic HTML, SEO metadata, Open Graph tags and JSON-LD |
-| `styles.css` | Responsive dark theme with CSS variables and a print stylesheet |
-| `script.js` | Mobile menu, footer year and scroll reveal (page works without it) |
+| `styles.css` | Ledger-page design: red margin rule, dotted leaders, double-rule totals; responsive, with a print stylesheet |
+| `script.js` | Keeps the footer year current (page works without it) |
+| `fonts/` | Self-hosted Zilla Slab and Public Sans (SIL Open Font License) |
 | `resume.html` / `Hensley_Resume.pdf` | Printable resume and its PDF export |
 | `vercel.json` | Clean URLs, caching and security headers (CSP, frame and referrer policies) |
 
