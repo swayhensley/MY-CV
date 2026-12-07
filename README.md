@@ -1,29 +1,37 @@
-﻿# Hensley Omondi A. — Portfolio & Curriculum Vitae
+# Hensley Omondi | DevOps & Cloud Engineer
 
-> **Financial Systems Architect & DevOps Engineer**  
-> Ontario, Canada | Canada PR Holder | [LinkedIn](https://linkedin.com) | [GitHub](https://github.com/swayhensley)
+Personal portfolio and CV site. **Live:** https://my-cv-nine-smoky.vercel.app/
 
----
+A single-page static site with no build step and no third-party scripts, so it loads fast and deploys anywhere.
 
-## 🌟 Overview
-This repository contains the source code for the personal portfolio website and printable curriculum vitae of **Hensley Omondi A.**, showcasing production systems in:
-- **Audit-Proof Financial Ledgers & Wallets** (PostgreSQL \SELECT ... FOR UPDATE\, Double-Entry Bookkeeping, ACID compliance)
-- **High-Volume Cloud Architectures** (Fastify, Next.js, Docker, Kubernetes, CI/CD pipelines)
-- **Algorithmic Quantitative Trading** (MetaTrader 5 MQL5 tick-level expert advisors)
-- **Fiscal Statutory Compliance** (KRA eTIMS, BCLB automated tax compliance engines)
+## What it shows
+- Experience, with the Unda Bet CTO role, Granular IT and Nairobi Garments
+- Production projects with the stack, what each one does and live links
+- Skills grouped by area, plus the AWS and Terraform portfolio I am building
+- Credentials, and a downloadable resume (`Hensley_Resume.pdf`)
 
----
+## Structure
+| File | Purpose |
+| --- | --- |
+| `index.html` | The page: semantic HTML, SEO metadata, Open Graph tags and JSON-LD |
+| `styles.css` | Responsive dark theme with CSS variables and a print stylesheet |
+| `script.js` | Mobile menu, footer year and scroll reveal (page works without it) |
+| `resume.html` / `Hensley_Resume.pdf` | Printable resume and its PDF export |
+| `vercel.json` | Clean URLs, caching and security headers (CSP, frame and referrer policies) |
 
-## 📁 Repository Structure
-- \index.html\ — Dynamic interactive portfolio website (Vercel ready)
-- \styles.css\ — Modern obsidian & neon glassmorphism styling
-- \script.js\ — Particle network canvas, typing effects, project filter engine
-- \profile.png\ — Natural portrait photo
-- \esume.html\ — Clean 1-page printable resume
-- \Hensley_Resume.pdf\ — Official downloadable PDF resume
-- \ercel.json\ — Production deployment configuration for Vercel
+## Run locally
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
----
+## Regenerate the resume PDF
+```bash
+google-chrome --headless --no-pdf-header-footer --print-to-pdf=Hensley_Resume.pdf resume.html
+```
 
-## 🚀 Deployment
-Designed for instant zero-configuration deployment to [Vercel](https://vercel.com).
+## Deploy
+Connected to Vercel. Every pull request gets a preview deployment, and merging to `main` publishes to production.
+
+## Contact
+Hensleyomondi@gmail.com · [LinkedIn](https://www.linkedin.com/in/hensley-omondi/) · [GitHub](https://github.com/swayhensley)

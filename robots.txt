@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://my-cv-nine-smoky.vercel.app/sitemap.xml
