@@ -77,6 +77,8 @@ ol.plain { list-style: decimal; padding-left: 1.4rem; }
 .hero { border-top: 0; }
 .hero-body { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 2.5rem; align-items: start; padding-top: 3.2rem; padding-bottom: 2.2rem; }
 h1 { font-size: clamp(2.4rem, 5.2vw, 4rem); line-height: 1.04; max-width: 15ch; }
+#h-hero { transform: rotate(-2deg); transform-origin: left center; margin: 0.4rem 0 1.4rem; }
+@media (prefers-reduced-motion: no-preference) { #h-hero { transition: transform .3s ease; } #h-hero:hover { transform: rotate(0deg); } }
 .lede { font-size: 1.2rem; line-height: 1.6; margin: 1.5rem 0 1.4rem; max-width: 52ch; }
 .stamp-line { margin: 0 0 1.6rem; }
 .stamp { display: inline-block; font-family: var(--display); font-weight: 600; font-size: 1.05rem; color: var(--stamp); border: 3px double var(--stamp); padding: 0.3rem 0.9rem; transform: rotate(-1.5deg); }
