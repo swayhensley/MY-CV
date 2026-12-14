@@ -5,7 +5,7 @@ Personal portfolio and CV site. **Live:** https://my-cv-nine-smoky.vercel.app/
 A single-page static site with no build step and no third-party scripts, so it loads fast and deploys anywhere.
 
 ## What it shows
-- Experience, with the Unda Bet CTO role, Granular IT and Nairobi Garments
+- Experience, with the Unda Bet cloud and DevOps lead role, Granular IT and Nairobi Garments
 - Production projects with the stack, what each one does and live links
 - Skills grouped by area, plus the AWS and Terraform portfolio I am building
 - Credentials, and a downloadable resume (`Hensley_Resume.pdf`)
