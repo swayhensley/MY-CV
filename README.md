@@ -1,4 +1,4 @@
-# Hensley Omondi | DevOps & Cloud Engineer
+# Hensley Omondi | Senior Cloud & DevOps Engineer
 
 Personal portfolio and CV site. **Live:** https://my-cv-nine-smoky.vercel.app/
 
